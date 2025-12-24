@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+lang.jsonl
+.DS_Store
